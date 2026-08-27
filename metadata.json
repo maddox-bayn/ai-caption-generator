@@ -1,0 +1,6 @@
+{
+  "name": "AI Caption Generator",
+  "description": "Generate high-engagement, ready-to-post social captions with customizable tones, platforms, and Gemini AI.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
